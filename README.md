@@ -76,3 +76,6 @@ python tests/test_graphics.py
 ## 5. External Code & Assets Statement
 - Gameplay rules and maze generation logic were adapted from the course starter file `Start2Dto3D.py` provided for `GEIAL31L-B2a`.
 - All 3D linear algebra, rasterization, clipping, lighting, procedural textures (generated via Pillow), and character/environment meshes were written originally for this project without external 3D engines or third-party assets.
+
+## 6. Demo Video
+- **Gameplay & Feature Walkthrough (2–4 min):** [Watch / Download Demo Video (GitHub Release v1.0.0)](https://github.com/2287557809-netizen/worms-garden-adventure-3d/releases/tag/v1.0.0)
